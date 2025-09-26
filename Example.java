@@ -3,8 +3,8 @@ class Example{
 	public static void main(String [] args){
 
 	System.out.println("Hello World! ");
-	Cat cat1 =  new Cat();
-        cat1.speak();
+	Dog dog1 =  new Dog();
+        dog1.speak();
 
 	}
 }
